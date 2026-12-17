@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+weights/
+models/
+*.pt
+*.onnx
+*.mp4
+cache/
+results/pilot/preds/

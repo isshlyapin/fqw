@@ -1,0 +1,28 @@
+{
+  "device": "mps",
+  "detector": "weights/yolov8s.pt",
+  "light_detector": "weights/yolov8n.pt",
+  "imgsz": 960,
+  "sequences": [
+    {
+      "name": "MOT17-04-FRCNN",
+      "frames": 525,
+      "fps": 30,
+      "resolution": "1920x1080"
+    },
+    {
+      "name": "MOT17-09-FRCNN",
+      "frames": 263,
+      "fps": 30,
+      "resolution": "1920x1080"
+    },
+    {
+      "name": "MOT17-11-FRCNN",
+      "frames": 450,
+      "fps": 30,
+      "resolution": "1920x1080"
+    }
+  ],
+  "detector_main_mean_ms": 13.76,
+  "detector_main_fps": 72.7
+}
