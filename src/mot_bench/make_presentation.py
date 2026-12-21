@@ -374,7 +374,7 @@ def build_pptx(fig_dir: Path, out_path: Path) -> None:
 
     _add_textbox(
         s1, 0.95, 6.50, 11.5, 0.45,
-        "Исполнитель: [Ф.И.О. студента]   |   Научный руководитель: [Ф.И.О. преподавателя]   |   2026",
+        "Исполнитель: Шляпин Илья Семенович   |   Научный руководитель: Щаников Сергей Андреевич   |   2026",
         font_size=11.5, color=RGBColor(0x94, 0xA3, 0xB8),
     )
 
@@ -866,7 +866,7 @@ def build_html(fig_dir: Path, out_path: Path) -> None:
           <div class="pill"><strong>Стресс-тесты</strong><span>FPS 30→5 к/с • детектор • N людей</span></div>
         </div>
       </div>
-      <div class="title-meta">Исполнитель: [Ф.И.О. студента] &nbsp;|&nbsp; Научный руководитель: [Ф.И.О. преподавателя] &nbsp;|&nbsp; 2026</div>
+      <div class="title-meta">Исполнитель: Шляпин Илья Семенович &nbsp;|&nbsp; Научный руководитель: Щаников Сергей Андреевич &nbsp;|&nbsp; 2026</div>
     </div>
   </section>
 

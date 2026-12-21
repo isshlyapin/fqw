@@ -78,7 +78,7 @@ def build_nir_pptx(fig_dir_sct: Path, fig_dir_ict: Path, out_path: Path) -> None
 
     _add_textbox(
         s1, 0.95, 6.48, 11.5, 0.45,
-        "Выполнил: [Ф.И.О. студента], гр. [Группа]   |   Научный руководитель: [Ф.И.О. научного руководителя]   |   github.com/isshlyapin/fqw",
+        "Выполнил: Шляпин Илья Семенович   |   Научный руководитель: Щаников Сергей Андреевич   |   github.com/isshlyapin/fqw",
         font_size=11.5, color=RGBColor(0x94, 0xA3, 0xB8),
     )
 
@@ -391,7 +391,7 @@ def build_nir_html(fig_dir_sct: Path, fig_dir_ict: Path, out_path: Path) -> None
           <div class="pill"><strong>Готовность ВКР</strong><span>Гл.1 ~70% • Гл.2 ~60% • Гл.3 ~35%</span></div>
         </div>
       </div>
-      <div class="title-meta">Выполнил: [Ф.И.О. студента], гр. [Группа] &nbsp;|&nbsp; Научный руководитель: [Ф.И.О. научного руководителя] &nbsp;|&nbsp; github.com/isshlyapin/fqw</div>
+      <div class="title-meta">Выполнил: Шляпин Илья Семенович &nbsp;|&nbsp; Научный руководитель: Щаников Сергей Андреевич &nbsp;|&nbsp; github.com/isshlyapin/fqw</div>
     </div>
   </section>
 
